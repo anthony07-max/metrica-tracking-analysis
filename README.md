@@ -47,7 +47,7 @@ Physical data tells a coach who is fading and when to substitute; pitch control 
 ```bash
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-bash run_pipeline.sh            # download (~190 MB), clean, analyse, write charts
+bash run_pipeline.sh            # download (~160 MB), clean, analyse, write charts
 streamlit run app/streamlit_app.py
 ```
 
