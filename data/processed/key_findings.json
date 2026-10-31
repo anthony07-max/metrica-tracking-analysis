@@ -1,0 +1,46 @@
+{
+  "outfield_full_match_players": 30,
+  "median_distance_full_match_km": 10.29,
+  "median_h2_vs_h1_pace_change_pct": -10.2,
+  "share_players_slower_in_h2_pct": 90.0,
+  "median_hsr_m_full_match": 715.0,
+  "top_hsr_player": {
+    "game": 1,
+    "player": "Home_8",
+    "hsr_m": 1353,
+    "distance_km": 11.22
+  },
+  "m_per_min_first15_h1": 121.6,
+  "m_per_min_last_block_h2": 99.9,
+  "pass_attempts": 2046,
+  "completion_overall_pct": 86.2,
+  "completion_by_pc_band_pct": {
+    "0-20%": 10.7,
+    "20-40%": 18.5,
+    "40-60%": 58.4,
+    "60-80%": 90.5,
+    "80-100%": 99.4
+  },
+  "attempts_by_pc_band": {
+    "0-20%": 84,
+    "20-40%": 130,
+    "40-60%": 166,
+    "60-80%": 264,
+    "80-100%": 1402
+  },
+  "cv_auc": {
+    "length only": 0.603,
+    "pitch control only": 0.966,
+    "pitch control + length": 0.965
+  },
+  "passes_into_lost_space": 290,
+  "completion_into_lost_space_pct": 23.8,
+  "completion_into_controlled_space_pct": 96.5,
+  "median_area_in_possession_m2": 1073,
+  "median_area_out_of_possession_m2": 744,
+  "median_width_in_m": 47.4,
+  "median_width_out_m": 37.3,
+  "median_length_in_m": 33.7,
+  "median_length_out_m": 29.7,
+  "shape_frames": 68614
+}
